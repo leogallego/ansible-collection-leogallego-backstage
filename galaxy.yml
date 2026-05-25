@@ -1,0 +1,45 @@
+---
+namespace: leogallego
+name: backstage
+version: 1.0.0
+readme: README.md
+authors:
+  - Leonardo Gallego <993814+leogallego@users.noreply.github.com>
+
+description: >-
+  Ansible collection for managing Backstage and Red Hat Developer Hub
+  via REST API - catalog entities, software templates, scaffolder tasks,
+  and RBAC
+
+license_file: LICENSE
+
+tags:
+  - backstage
+  - developer_hub
+  - rhdh
+  - catalog
+  - rbac
+  - devportal
+  - self_service
+
+dependencies: {}
+
+repository: https://github.com/leogallego/ansible-collection-leogallego-backstage
+documentation: https://github.com/leogallego/ansible-collection-leogallego-backstage
+homepage: https://github.com/leogallego/ansible-collection-leogallego-backstage
+issues: https://github.com/leogallego/ansible-collection-leogallego-backstage/issues
+
+build_ignore:
+  - .gitignore
+  - changelogs/.plugin-cache.yaml
+  - .devcontainer
+  - .github
+  - .vscode
+  - .pre-commit-config.yaml
+  - .isort.cfg
+  - .prettierignore
+  - devfile.yaml
+  - tox-ansible.ini
+  - test-requirements.txt
+  - pyproject.toml
+  - tmp/
